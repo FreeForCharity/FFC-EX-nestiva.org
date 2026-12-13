@@ -213,7 +213,7 @@ export const siteConfig: SiteConfig = {
   keywords: ['Nestiva', 'nonprofit', 'charity'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
-  social: [],
+  social: [{ label: '', href: '' }],
   ein: '',
   phone: { display: '', tel: '' },
   addresses: [],
@@ -233,17 +233,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: [
-    'email',
-    'phone',
-    'address',
-    'ein',
-    'guidestar',
-    'social',
-    'team',
-    'donationUrl',
-    'volunteerUrl',
-  ],
+  pending: ['email', 'phone', 'address', 'ein', 'guidestar', 'team', 'donationUrl', 'volunteerUrl'],
 }
 
 function configuredBasePath(): string {
